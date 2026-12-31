@@ -208,8 +208,8 @@ android {
     ndkVersion = armsx2NdkVersion.get()
 
     defaultConfig {
-        applicationId = armsx2ApplicationId.get()
-        manifestPlaceholders["appLabel"] = armsx2AppLabel.get()
+        applicationId = "com.we10droid.app"
+        manifestPlaceholders["appLabel"] = "WE10DROID"
         minSdk = armsx2MinSdk.get().toInt()
         targetSdk = 37
         versionCode = providers.gradleProperty("armsx2.versionCode").orNull?.toInt() ?: 1088
